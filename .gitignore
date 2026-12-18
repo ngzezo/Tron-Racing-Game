@@ -1,0 +1,22 @@
+# Maven build output
+target/
+
+# IDE and editor metadata
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Compiled class files
+*.class
+
+# JVM crash logs
+hs_err_pid*
+replay_pid*
+
+# OS metadata and WSL/Windows download markers
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
